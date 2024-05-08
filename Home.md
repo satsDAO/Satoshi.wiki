@@ -1,7 +1,7 @@
 Welcome to the Satoshi wiki!
 
 Implements a vault for tBTC token where 1 tBTC equals 1e8 SATS (Satoshis). This contract allows depositing and withdrawing tBTC in a way that represents these transactions in SATS, managing the conversion and keeping track of the net flow of tBTC within the contract. 
-You view detail API of [SATS (Satoshi) Contracts](/SatoshiAPI)
+You view detail API of [SATS (Satoshi) Contracts](https://github.com/satsDAO/Satoshi/wiki/SATS-(Satoshi)-API))
 
 ## Instructions to Mint SATS on Base
 
