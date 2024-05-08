@@ -1,5 +1,33 @@
 Welcome to the Satoshi wiki!
 
+## Instructions to Mint SATS on Base
+
+1. **Approve tBTC**
+
+    Go to tBTC contract: [tBTC Contract](https://basescan.org/address/0x236aa50979d5f3de3bd1eeb40e81137f22ab794b#writeProxyContract)
+
+    - Function: `Approve / increaseAllowance`
+    - Spender: `0x9d36F8f62347538440a212e9162f534f797542df` (SATS contract address)
+    - Amount: `1` (use decimal tools to add 1e18)
+
+2. **Mint SATS**
+
+    Go to SATS contract: [SATS Contract](https://basescan.org/address/0x9d36f8f62347538440a212e9162f534f797542df#writeContract)
+
+    - Function: `deposit`
+    - Assets: `1` (amount in tBTC, add 1e18 decimals)
+    - Receiver:  <<= Your wallet address >>
+
+3. **Withdraw tBTC**
+
+    Go to SATS contract: [SATS Contract](https://basescan.org/address/0x9d36f8f62347538440a212e9162f534f797542df#writeContract)
+
+    - Function: `withdraw`
+    - Assets: `1` (amount in tBTC, add 1e18 decimals)
+    - Receiver:  <<= Your wallet address >>
+    - Owner:  <<= Your wallet address >>
+
+
 ## Deployments
 
 ```sh
